@@ -1,11 +1,11 @@
 # AI Workforce — commercial demo
-Frontend-only Next.js App Router / React / TypeScript prototype. No credentials, AI calls, backend or external data. All events, repositories and test results are fictional. Spanish UI. State resets on reload.
+Frontend-only Next.js App Router / React / TypeScript prototype. No credentials, AI calls, backend or external data. All events, repositories and test results are fictional. English cyberpunk-inspired UI with six tabs, original SVG pixel avatars and CSS animation. State resets on reload.
 
 ## Run
 Use Node.js 22. `npm install`, then `npm run dev`. For production check `npm run build` and `npm start`. Import the repository into Vercel using the Next.js preset; no environment variables needed.
 
 ## Demo
-Start automation, watch six stages across three fictional projects, select each project and approve or reject its simulated PR. Adjust cost assumptions. Savings = approved baseline hours × hourly rate − approved tasks × (AI cost per task + review hours × hourly rate). Negative savings are possible. No real merge or deployment.
+Launch mission, watch six stages across three fictional projects, select each project and approve or reject its simulated PR. Adjust cost assumptions. Savings = approved baseline hours × hourly rate − approved tasks × (AI cost per task + review hours × hourly rate). Negative savings are possible. No real merge or deployment.
 
 ## Production architecture (not implemented)
 - Jira webhook receiver with signature/auth validation, event deduplication, ticket eligibility rules and durable queue. Polling fallback if webhooks unavailable.
